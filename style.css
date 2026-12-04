@@ -1,0 +1,191 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+}
+
+h1 {
+    color: #2563eb;
+}
+
+p {
+    color: #333333;
+    font-size: 18px;
+}
+
+nav {
+    background-color: #2563eb;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 60px 20px;
+    background-color: white;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+.hero h2 {
+    color: #2563eb;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero {
+    padding: 60px 20px;
+    background-color: white;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+.hero h2 {
+    color: #2563eb;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero {
+    padding: 60px 20px;
+    background-color: white;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+.hero h2 {
+    color: #2563eb;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.partners {
+    padding: 30px 20px;
+}
+
+.student-card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.student-card h3 {
+    color: #2563eb;
+}
+
+.about {
+    background-color: white;
+    padding: 40px 20px;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+.about h2 {
+    color: #2563eb;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.interest {
+    background-color: white;
+    padding: 40px 20px;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+.interest input {
+    display: block;
+    width: 80%;
+    max-width: 350px;
+    padding: 12px;
+    margin: 15px auto;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.partners {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.partners h2 {
+    width: 100%;
+    text-align: center;
+}
+
+footer {
+    background-color: #2563eb;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+footer p {
+    color: white;
+    font-size: 14px;
+}
+
+
+
+
